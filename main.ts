@@ -11,8 +11,8 @@ import { join, resolve } from "node:path";
 
 const RECIPE =
   "30 ml jojoba + 12 drops top (orange, mandarin, bergamot, orange blossom), " +
-  "8 heart (Turkish rose, jasmine, ylang ylang, mimosa), " +
-  "6 base (patchouli, white musk, vanilla, vetiver, tonka, opoponax). " +
+  "8 drops heart (Turkish rose, jasmine, ylang ylang, mimosa), " +
+  "6 drops base (patchouli, white musk, vanilla, vetiver, tonka, opoponax). " +
   "Rest 4 weeks, shake daily. " +
   "Patch-test; bergamot phototoxic, no sun 12 h.";
 
